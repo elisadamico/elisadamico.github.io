@@ -131,7 +131,7 @@ projects:
 
 <div class="section"><div class="container narrow prose">
 
-Data and code for my published articles are on Harvard Dataverse.
+Data and code for my published articles are on Harvard Dataverse. For a walkthrough of how to set up a reproducible project from the start, see the [Reproducible Projects slides](/assets/files/ecr-forum-nov2026.pdf) from the SPIRe ECR Forum (with Nikita Khokhlov).
 
 {% yearlist %}
 2026 | [Regional El Niño Patterns Shape Wheat-Flour Price Responses to Climate Disasters](https://doi.org/10.7910/DVN/4QHFA1). Replication data for my article in *Environmental Research Letters*.
