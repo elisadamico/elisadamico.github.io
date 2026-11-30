@@ -26,7 +26,7 @@ heading: Mentoring & Supervision
 ### Early Career and Doctoral Development
 
 - **2026– · Organizer, [SPIRe Early Career Researcher Forum](https://www.ucd.ie/spire/newsandevents/spireearlycareerresearcherforum/)**<br>University College Dublin
-- **2026– · Organizer, SPIRe PhD Workshop**<br>University College Dublin
+- **2026– · Organizer, SPIRe PhD Workshop**<br>University College Dublin · [December 2026](/assets/files/spire-phd-workshop-dec2026.pdf) · [November 2025](/assets/files/spire-phd-workshop-nov2025.pdf)
 - **2026– · Founder, [WICIP Network](/wicip/)**<br>Monthly professional development sessions for women in comparative and international politics. The talks, with slides and key takeaways, are in the [WICIP Session Library](/wicip/sessions/)
 
 <p><a class="btn btn-outline" href="/teaching/">Teaching Experience</a></p>

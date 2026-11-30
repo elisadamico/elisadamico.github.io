@@ -65,7 +65,7 @@ Climate-Conflict Nexus, International Political Economy, Development, Climate Po
 **D’Amico, E.**, & Houghton, K. *Profit through Peace: Energy Transitions and the Political Economy of Sustainable Peace*. Special issue, *PNAS*.
 Maboudi, T., **D’Amico, E.**, & Burge, K. *Judging the Climate: Political Ideology and Climate Lawsuits*.
 **D’Amico, E.**, & Lujala, P. *Minerals, Markets, and Armed Conflict: Rare Earths in the Modern Green Economy*.
-**D’Amico, E.** *Weathering War: How Environmental Shocks Shape Rebel Strategies and Peace Outcomes*.
+**D’Amico, E.** *Weathering War: How Environmental Shocks Shape Rebel Strategies and Peace Outcomes*. [Seminar poster](/assets/img/weathering-war-seminar-poster.png)
 {% endyearlist %}
 
 <h3>Working Projects</h3>
