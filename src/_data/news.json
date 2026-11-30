@@ -551,6 +551,33 @@
       "kind": "event"
     },
     {
+      "date": "14 December 2026",
+      "title": "Invited seminar at Sogang University, Seoul",
+      "text": "Presenting "Weathering War: How Environmental Shocks Shape Rebel Strategies and Peace Outcomes" at the Geppert School of International Studies and the Sogang Institute for International and Area Studies.",
+      "url": "/assets/img/weathering-war-seminar-poster.png",
+      "link_label": "See the poster",
+      "sort": "2026-12-14",
+      "kind": "event"
+    },
+    {
+      "date": "24 November 2026",
+      "title": "SPIRe ECR Forum: Reproducible Projects",
+      "text": "With Nikita Khokhlov, on setting a research project up so it survives you, from deposited archives to git.",
+      "url": "/assets/files/ecr-forum-nov2026.pdf",
+      "link_label": "See the slides",
+      "sort": "2026-11-24",
+      "kind": "event"
+    },
+    {
+      "date": "1 December 2026",
+      "title": "SPIRe PhD Workshop",
+      "text": "Four doctoral presentations on refugee politics, rebel taxation, World Bank reporting, and technology and justice.",
+      "url": "/assets/files/spire-phd-workshop-dec2026.pdf",
+      "link_label": "See the programme",
+      "sort": "2026-12-01",
+      "kind": "event"
+    },
+    {
       "date": "18 November 2026",
       "title": "WICIP session: Revise & Resubmit",
       "text": "How to read a decision letter, plan the revisions, write a response memo reviewers can follow, and push back when you need to.",

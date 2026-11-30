@@ -49,6 +49,10 @@ guides:
     kind: Stata and Excel tools
     about: Merging datasets on country names despite differences in spelling, abbreviations, codes, and languages.
     url: https://github.com/elisadamico/Country-Name-Standardization-Stata-and-Excel
+  - name: Reproducible Projects
+    kind: Slides
+    about: Setting a project up so it survives you. Covers deposited archives, what journals accept, Dataverse and OSF, data you cannot share, qualitative work, and getting started with git. With Nikita Khokhlov, from the SPIRe ECR Forum (24 November 2026).
+    url: /assets/files/ecr-forum-nov2026.pdf
   - name: Updated GDELT Data Extraction
     kind: SQL guide
     about: A working sample of the query format the current GDELT SQL interface requires.
