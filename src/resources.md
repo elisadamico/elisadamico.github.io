@@ -53,6 +53,7 @@ guides:
     kind: Slides
     about: Setting a project up so it survives you. Covers deposited archives, what journals accept, Dataverse and OSF, data you cannot share, qualitative work, and getting started with git. With Nikita Khokhlov, from the SPIRe ECR Forum (24 November 2026).
     url: /assets/files/ecr-forum-nov2026.pdf
+    link_label: View the slides
   - name: Updated GDELT Data Extraction
     kind: SQL guide
     about: A working sample of the query format the current GDELT SQL interface requires.
