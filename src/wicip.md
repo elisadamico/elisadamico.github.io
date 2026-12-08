@@ -45,6 +45,7 @@ meetings:
   - date: December 16, 2026
     theme: Finding International Funding
     detail: Grants and funding opportunities across countries
+    done: true
 ---
 
 <div class="section"><div class="container prose">
