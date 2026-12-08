@@ -516,5 +516,74 @@
         "text": "Deadlines are usually soft and extensions are common, but turning revisions around quickly helps on the job market. Expect more than one round."
       }
     ]
+  },
+  {
+    "slug": "international-funding",
+    "theme": "Finding International Funding",
+    "date": "16 December 2026",
+    "sort": "2026-12-16",
+    "speakers": [
+      "Elisa D’Amico"
+    ],
+    "summary": "The kinds of funding available at each career stage, who can hold what across borders, the main schemes in the US, UK, Europe and Ireland, and how one small grant can lead to the next.",
+    "youtube": "",
+    "slides": "/assets/files/wicip/international-funding.pdf",
+    "tags": [
+      "Collaboration",
+      "Grants and prizes",
+      "Moving abroad",
+      "Networking",
+      "Research agenda"
+    ],
+    "takeaways": [
+      {
+        "tag": "Grants and prizes",
+        "text": "Funding comes in four sizes. There are big multi-partner team grants, mid-sized grants led by one PI, personal fellowships, and contracts with ministries, foundations and other partners."
+      },
+      {
+        "tag": "Grants and prizes",
+        "text": "Start small. Internal seed money, society grants and travel awards all count on a CV, and a funded pilot makes a bigger application credible."
+      },
+      {
+        "tag": "Grants and prizes",
+        "text": "Read eligibility first. Many schemes need a permanent or long contract to lead, some fellowships require that you do not hold one, and most windows are counted in years from the PhD."
+      },
+      {
+        "tag": "Moving abroad",
+        "text": "For most schemes the host institution matters more than your citizenship. You usually apply through a host and a faculty sponsor there, who takes your application forward."
+      },
+      {
+        "tag": "Collaboration",
+        "text": "COST Actions and university alliances such as Una Europa are good ways into European networks, and they open doors to consortium bids."
+      },
+      {
+        "tag": "Collaboration",
+        "text": "Be the missing piece. Consortium bids often need a particular method, discipline or country, and filling that gap is a way onto a bigger grant."
+      },
+      {
+        "tag": "Grants and prizes",
+        "text": "Research offices are not all equal. Good ones set internal deadlines, help build the budget and check eligibility, so contact them early and set your own deadline a week before theirs."
+      },
+      {
+        "tag": "Grants and prizes",
+        "text": "Letters of support, sign-offs from senior staff, the budget justification and partner paperwork usually take longer than the writing."
+      },
+      {
+        "tag": "Grants and prizes",
+        "text": "One grant can feed the next. A seed-funded working group can lead to a policy brief, new partners and a bigger application."
+      },
+      {
+        "tag": "Grants and prizes",
+        "text": "Rejection is normal. Read the feedback for what it allows, fix what was missing and resubmit."
+      },
+      {
+        "tag": "Research agenda",
+        "text": "Plan a year or more ahead and keep a pipeline, aiming for a big, a mid-sized and a small application each year so your agenda does not go stale while you wait."
+      },
+      {
+        "tag": "Networking",
+        "text": "Much funding comes through conversation. Ask funders and your institution what is available, put expected call dates in your calendar, and ask colleagues who have held a grant to share their application."
+      }
+    ]
   }
 ]
