@@ -3,6 +3,32 @@ layout: base.njk
 title: Student Resources
 heading: Student Resources
 description: Code templates, data guides, and tools for students working with quantitative and spatial data.
+rhelp:
+  - name: Installing R and RStudio
+    kind: Guide
+    about: Step-by-step setup for R, RStudio, and the tidyverse, with older RStudio releases for Macs on macOS 13 or earlier.
+    url: /r-help/install/
+    link_label: Read the guide
+  - name: Common R Errors, Decoded
+    kind: Guide
+    about: Plain-English translations of the error messages beginners see most, with the fix for each.
+    url: /r-help/errors/
+    link_label: Read the guide
+  - name: Writing and Rendering in Quarto
+    kind: Guide
+    about: How to write text and R code in one document, render it to HTML or PDF, and fix a render that fails.
+    url: /r-help/quarto/
+    link_label: Read the guide
+  - name: Glossary of Key Terms
+    kind: Reference
+    about: Short, plain-language definitions of the terms in an introductory statistics course, from residuals to p-values.
+    url: /r-help/glossary/
+    link_label: Open the glossary
+  - name: "Sample Week: Simple Regression"
+    kind: Slides and lab
+    about: Concept slides and a Quarto lab with data from my graduate statistics course, POL40950 at University College Dublin.
+    url: /pol40950/
+    link_label: See the sample week
 templates:
   - name: Three-Variable Chart Builder
     kind: Interactive tool
@@ -64,6 +90,14 @@ guides:
 
 These are materials I have put together for my own students and research assistants. Feel free to use and adapt them. If you use one in a course, I’d be glad to hear about it.
 
+</div></div>
+
+<div class="page-title"><h2>Getting Started with R</h2></div>
+
+<div class="section"><div class="container">
+<div class="link-cards">
+{% for t in rhelp %}<a class="link-card" href="{{ t.url }}"><p class="post-tag">{{ t.kind }}</p><h3>{{ t.name }}</h3><p>{{ t.about }}</p><span class="more">{{ t.link_label }}</span></a>
+{% endfor %}</div>
 </div></div>
 
 <div class="page-title"><h2>Code Templates</h2></div>

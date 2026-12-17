@@ -384,6 +384,14 @@ main a.btn-outline:hover { color: #0a0a0a; }
 .syllabus-list a:hover { border-color: var(--accent); background: #403d3a; text-decoration: none; }
 .syllabus-title { display: block; font-family: var(--font-head); font-weight: 500; color: #fff; }
 .syllabus-meta { display: block; margin-top: 0.25rem; font-size: 0.85rem; color: var(--text-muted); }
+.syllabus-list a.syllabus-extra {
+  border-top: 0;
+  background: var(--surface);
+  padding: 0.45rem 2.6rem 0.45rem 1rem;
+  font-size: 0.85rem;
+  color: var(--accent);
+}
+.syllabus-list a.syllabus-extra::after { content: "\2192"; top: 0.4rem; font-size: 0.85rem; }
 
 .portrait { max-width: 230px; margin: 0 auto 2rem; }
 
@@ -653,3 +661,46 @@ details.transcript .cut { color: var(--text-muted); text-align: center; }
 .wicip-search { margin: 1rem 0 1.5rem; }
 .wicip-search .wicip-results { margin-top: 0.9rem; }
 .wicip-search .wicip-results:not(:has(li:not([hidden]))) { display: none; }
+
+/* --------------------------------------------------------------------------
+   Code, tables, definition lists, and callouts in prose (R help pages).
+   -------------------------------------------------------------------------- */
+.prose ol { padding-left: 1.4rem; margin: 0 0 1.5rem; }
+.prose ol li { margin-bottom: 0.6rem; }
+.prose code {
+  background: var(--surface-raised);
+  color: #e4e1de;
+  padding: 0.1em 0.35em;
+  border-radius: 3px;
+  font-size: 0.88em;
+}
+.prose pre {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  padding: 0.85rem 1rem;
+  margin: 0 0 1.5rem;
+  overflow-x: auto;
+  line-height: 1.5;
+}
+.prose pre code { background: none; padding: 0; font-size: 0.88rem; }
+.prose .table-wrap { overflow-x: auto; margin: 0 0 1.5rem; }
+.prose table { border-collapse: collapse; width: 100%; font-size: 0.95rem; line-height: 1.55; }
+.prose th,
+.prose td { border: 1px solid var(--rule); padding: 0.6em 0.75em; text-align: left; vertical-align: top; }
+.prose th { background: var(--surface); color: var(--text-strong); font-family: var(--font-head); font-weight: 600; }
+.prose dl { margin: 0 0 1.75rem; }
+.prose dt { color: var(--text-strong); font-weight: 700; margin-top: 1rem; }
+.prose dd { margin: 0.15rem 0 0; }
+.prose .tip,
+.prose .warn {
+  background: var(--surface);
+  border-left: 3px solid var(--text-muted);
+  border-radius: 3px;
+  padding: 0.9rem 1.15rem;
+  margin: 0 0 1.5rem;
+}
+.prose .warn { border-left-color: var(--accent); }
+.prose .tip > :last-child,
+.prose .warn > :last-child { margin-bottom: 0; }
+.prose .r-help-nav { font-size: 0.95rem; }

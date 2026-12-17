@@ -8,6 +8,7 @@ syllabi:
       - title: "POL40950: Introduction to Statistics"
         where: University College Dublin, 2026
         file: /assets/files/syllabus-pol40950.pdf
+        materials: /pol40950/
       - title: "From Structural Violence to ‘Resource Wars’: The Climate Change, Conflict, and Displacement Nexus"
         where: SOAS University of London, International Summer Course on (Im)mobilities, 2025
         file: /assets/files/syllabus-soas-iscm.pdf
@@ -113,7 +114,7 @@ Courses: *Ethics and Politics*, *Comparative Government*, *Empirical Political S
 <p class="side-note">Full syllabi for courses I have taught or designed, as PDF downloads.</p>
 {% for group in syllabi %}<h3 class="syllabus-level">{{ group.level }}</h3>
 <ul class="syllabus-list">
-{% for course in group.courses %}<li><a href="{{ course.file }}"><span class="syllabus-title">{{ course.title }}</span><span class="syllabus-meta">{{ course.where }}</span></a></li>
+{% for course in group.courses %}<li><a href="{{ course.file }}"><span class="syllabus-title">{{ course.title }}</span><span class="syllabus-meta">{{ course.where }}</span></a>{% if course.materials %}<a class="syllabus-extra" href="{{ course.materials }}">Sample week and course materials</a>{% endif %}</li>
 {% endfor %}</ul>
 {% endfor %}
 
