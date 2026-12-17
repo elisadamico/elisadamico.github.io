@@ -27,7 +27,7 @@ rhelp:
   - name: "Sample Week: Simple Regression"
     kind: Slides and lab
     about: Concept slides and a Quarto lab with data from my graduate statistics course, POL40950 at University College Dublin.
-    url: /pol40950/
+    url: /teaching/pol40950/
     link_label: See the sample week
 templates:
   - name: Three-Variable Chart Builder
