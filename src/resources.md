@@ -92,14 +92,6 @@ These are materials I have put together for my own students and research assista
 
 </div></div>
 
-<div class="page-title"><h2>Getting Started with R</h2></div>
-
-<div class="section"><div class="container">
-<div class="link-cards">
-{% for t in rhelp %}<a class="link-card" href="{{ t.url }}"><p class="post-tag">{{ t.kind }}</p><h3>{{ t.name }}</h3><p>{{ t.about }}</p><span class="more">{{ t.link_label }}</span></a>
-{% endfor %}</div>
-</div></div>
-
 <div class="page-title"><h2>Code Templates</h2></div>
 
 <div class="section"><div class="container">
@@ -113,6 +105,14 @@ These are materials I have put together for my own students and research assista
 <div class="section"><div class="container">
 <div class="link-cards">
 {% for t in guides %}<a class="link-card" href="{{ t.url }}"><p class="post-tag">{{ t.kind }}</p><h3>{{ t.name }}</h3><p>{{ t.about }}</p><span class="more">View on GitHub</span></a>
+{% endfor %}</div>
+</div></div>
+
+<div class="page-title"><h2>Getting Started with R</h2></div>
+
+<div class="section"><div class="container">
+<div class="link-cards">
+{% for t in rhelp %}<a class="link-card" href="{{ t.url }}"><p class="post-tag">{{ t.kind }}</p><h3>{{ t.name }}</h3><p>{{ t.about }}</p><span class="more">{{ t.link_label }}</span></a>
 {% endfor %}</div>
 </div></div>
 
