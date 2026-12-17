@@ -3,7 +3,7 @@ layout: base.njk
 title: Writing and Rendering Your Work in Quarto
 heading: Writing and Rendering in Quarto
 description: How to write text and R code together in a Quarto document, render it to HTML or PDF, and fix a render that fails.
-permalink: /r-help/quarto/
+permalink: /teaching/pol40950/r-help/quarto/
 ---
 
 <div class="section"><div class="container narrow prose">
@@ -11,7 +11,7 @@ permalink: /r-help/quarto/
 <p class="lede">Quarto turns your work into a clean, professional document. You write your text and your R code together in one file, then <strong>render</strong> it. R runs your code and drops the results and charts straight into the page, so there is no copying and pasting output, and your work is fully reproducible.</p>
 
 <h2 class="no-caps">You already have it</h2>
-<p>Quarto comes built into recent versions of RStudio, so if you have followed the <a href="/r-help/install/">install guide</a> there is nothing extra to download. If you ever need it on its own, it is at <a href="https://quarto.org/docs/get-started/">quarto.org/docs/get-started</a>.</p>
+<p>Quarto comes built into recent versions of RStudio, so if you have followed the <a href="/teaching/pol40950/r-help/install/">install guide</a> there is nothing extra to download. If you ever need it on its own, it is at <a href="https://quarto.org/docs/get-started/">quarto.org/docs/get-started</a>.</p>
 <p>To start a new document in RStudio, choose File, then New File, then Quarto Document. If your course gives you a template, start from that instead of a blank page.</p>
 
 <h2 class="no-caps">The three parts of a Quarto file</h2>
@@ -65,7 +65,7 @@ mean(my_data$co2_per_capita)
   <tr><th>Problem</th><th>Fix</th></tr>
   <tr><td>Render fails, but your chunks work when you run them by hand</td><td>Render runs in a <em>fresh</em> R session, so it does not see packages or data you loaded earlier by hand. Make sure every <code>library()</code> call and every step that loads your data is written into a chunk in the document.</td></tr>
   <tr><td>"cannot open file ... No such file or directory"</td><td>The data file is not in the same folder as your <code>.qmd</code>. Keep them together (an RStudio Project makes this automatic).</td></tr>
-  <tr><td>A specific chunk errors</td><td>Run that chunk on its own with the green arrow to see the message, then check <a href="/r-help/errors/">Common R errors, decoded</a>.</td></tr>
+  <tr><td>A specific chunk errors</td><td>Run that chunk on its own with the green arrow to see the message, then check <a href="/teaching/pol40950/r-help/errors/">Common R errors, decoded</a>.</td></tr>
   <tr><td>A package is missing during render</td><td>Install it once in the Console with <code>install.packages()</code>. Never put <code>install.packages()</code> inside the document itself.</td></tr>
 </table>
 </div>

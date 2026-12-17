@@ -7,22 +7,22 @@ rhelp:
   - name: Installing R and RStudio
     kind: Guide
     about: Step-by-step setup for R, RStudio, and the tidyverse, with older RStudio releases for Macs on macOS 13 or earlier.
-    url: /r-help/install/
+    url: /teaching/pol40950/r-help/install/
     link_label: Read the guide
   - name: Common R Errors, Decoded
     kind: Guide
     about: Plain-English translations of the error messages beginners see most, with the fix for each.
-    url: /r-help/errors/
+    url: /teaching/pol40950/r-help/errors/
     link_label: Read the guide
   - name: Writing and Rendering in Quarto
     kind: Guide
     about: How to write text and R code in one document, render it to HTML or PDF, and fix a render that fails.
-    url: /r-help/quarto/
+    url: /teaching/pol40950/r-help/quarto/
     link_label: Read the guide
   - name: Glossary of Key Terms
     kind: Reference
     about: Short, plain-language definitions of the terms in an introductory statistics course, from residuals to p-values.
-    url: /r-help/glossary/
+    url: /teaching/pol40950/r-help/glossary/
     link_label: Open the glossary
   - name: "Sample Week: Simple Regression"
     kind: Slides and lab

@@ -3,7 +3,7 @@ layout: base.njk
 title: Installing R and RStudio
 heading: Installing R and RStudio
 description: A step-by-step guide to installing R, RStudio, and the tidyverse, including older RStudio releases for older Macs.
-permalink: /r-help/install/
+permalink: /teaching/pol40950/r-help/install/
 ---
 
 <div class="section"><div class="container narrow prose">
@@ -57,10 +57,10 @@ permalink: /r-help/install/
 <h2 class="no-caps">If something goes wrong</h2>
 <ul>
   <li><strong>No working laptop, or the install will not cooperate?</strong> You can run everything free in your browser with <a href="https://posit.cloud/">Posit Cloud</a>. Make a free account and there is nothing to install.</li>
-  <li><strong>An error message?</strong> Check <a href="/r-help/errors/">Common R errors, decoded</a>.</li>
+  <li><strong>An error message?</strong> Check <a href="/teaching/pol40950/r-help/errors/">Common R errors, decoded</a>.</li>
 </ul>
 
-<p>Once you are set up, the next step is learning to write and render your work in <a href="/r-help/quarto/">Quarto</a>.</p>
+<p>Once you are set up, the next step is learning to write and render your work in <a href="/teaching/pol40950/r-help/quarto/">Quarto</a>.</p>
 
 {% include "r-help-nav.njk" %}
 

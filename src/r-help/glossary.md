@@ -3,7 +3,7 @@ layout: base.njk
 title: Glossary of Key Statistical Terms
 heading: Glossary of Key Terms
 description: Plain-language definitions of the terms used in an introductory statistics course, from variables and regression to p-values and confidence intervals.
-permalink: /r-help/glossary/
+permalink: /teaching/pol40950/r-help/glossary/
 ---
 
 <div class="section"><div class="container narrow prose">

@@ -3,7 +3,7 @@ layout: base.njk
 title: Common R Errors, Decoded
 heading: Common R Errors, Decoded
 description: Plain-English translations of the R error messages beginners see most, with the fix for each.
-permalink: /r-help/errors/
+permalink: /teaching/pol40950/r-help/errors/
 ---
 
 <div class="section"><div class="container narrow prose">
